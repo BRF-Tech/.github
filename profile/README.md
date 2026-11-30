@@ -75,7 +75,7 @@ agents, GPU and Hugging Face models and a built-in MCP server come with it. MIT 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BRF-Tech/runr/main/landing/shots/projects-dark.png">
-  <img src="https://raw.githubusercontent.com/BRF-Tech/runr/main/landing/shots/projects-light.png" alt="The RunR console: the projects of an organization" width="820">
+  <img src="https://raw.githubusercontent.com/BRF-Tech/runr/main/landing/shots/projects-dark.png" alt="The RunR console: the projects of an organization" width="820">
 </picture>
 
 ### Install
